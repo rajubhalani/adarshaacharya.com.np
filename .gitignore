@@ -52,9 +52,6 @@ typings/
 *.tgz
 
 # dotenv environment variable files
-.env.development
-.env.production
-.env
 
 # gatsby files
 .cache/
@@ -72,6 +69,10 @@ yarn-error.log
 
 
 ### VisualStudioCode ###
-.vscode/
 
 README.md
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
